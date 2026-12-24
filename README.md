@@ -24,11 +24,22 @@ My focus is on maintainable applications, intelligent automation and AI-driven e
 
 | Area | Focus |
 | --- | --- |
-| Backend | Node.js · Python |
+| Backend | TypeScript · Node.js · Python · FastAPI |
 | Frontend | React · Next.js |
 | Cloud & AI | AWS Bedrock · Agentic Frameworks |
 | Agentic development | Codex · Claude Code |
+| Infrastructure | Linux · Docker · CI/CD |
 
 ## Engineering principles
 
 Simplicity, reliability, security and measurable value.
+
+- Design clear system boundaries and maintainable interfaces.
+- Test critical paths and make trade-offs explicit.
+- Evaluate AI systems against real tasks, with human oversight where needed.
+- Use coding agents within reproducible, reviewable engineering workflows.
+
+## Connect
+
+[Professional website](https://chainreactdev-ai.github.io/) · [ChainReact](https://chainreact.cloud/)
+
